@@ -1,0 +1,18 @@
+# Node
+frontend/node_modules
+frontend/dist
+
+# Python
+backend/__pycache__
+backend/atmosync.db
+backend/*.pyc
+backend/__pycache__
+ml_model/__pycache__
+ml_model/*.pyc
+
+# Environment files
+**/.env
+*.env
+
+# VS Code
+.vscode
